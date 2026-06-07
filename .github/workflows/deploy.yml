@@ -1,0 +1,68 @@
+name: Deploy RAG Service
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  quality-gate:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.10'
+        cache: 'pip'
+        
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+        
+    - name: Run RAGAS Evaluation (Quality Gate)
+      env:
+        GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+        SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      run: |
+        # Uruchamiamy serwer w tle
+        # Używamy --host 0.0.0.0 i portu 8000
+        python main.py & 
+        
+        # Czekamy chwilę aż serwer wstanie
+        sleep 10
+        
+        # Uruchamiamy testy jakościowe
+        # Skrypt evaluate.py ma wbudowany mechanizm Quality Gate (Fail if Faithfulness < 0.95)
+        python evaluate.py
+
+  build-and-deploy:
+    needs: quality-gate
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v2
+      
+    - name: Login to DockerHub (Example)
+      uses: docker/login-action@v2
+      with:
+        username: ${{ secrets.DOCKERHUB_USERNAME }}
+        password: ${{ secrets.DOCKERHUB_TOKEN }}
+        
+    - name: Build and push
+      uses: docker/build-push-action@v4
+      with:
+        context: .
+        push: true
+        tags: user/bimos-rag:latest
+        cache-from: type=registry,ref=user/bimos-rag:buildcache
+        cache-to: type=registry,ref=user/bimos-rag:buildcache,mode=max

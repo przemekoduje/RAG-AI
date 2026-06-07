@@ -1,0 +1,121 @@
+2026-04-27 20:34:03,039 [INFO] [V] Inicjalizacja usług AI i Pinecone zakończona sukcesem.
+2026-04-27 20:34:03,039 [INFO] [V] Inicjalizacja usług AI i Pinecone zakończona sukcesem.
+2026-04-27 20:34:03,041 [INFO] === ROZPOCZYNAM SESJĘ SCRAPOWANIA: Gliwice 2024 ===
+2026-04-27 20:34:03,041 [INFO] === ROZPOCZYNAM SESJĘ SCRAPOWANIA: Gliwice 2024 ===
+2026-04-27 20:34:06,335 [INFO] [*] Otwieranie strony: https://wyszukiwarka.gunb.gov.pl
+2026-04-27 20:34:06,335 [INFO] [*] Otwieranie strony: https://wyszukiwarka.gunb.gov.pl
+2026-04-27 20:34:08,444 [INFO] [*] Ustawianie filtrów: Woj=13, Pow=p.50, Miasto=Gliwice
+2026-04-27 20:34:08,444 [INFO] [*] Ustawianie filtrów: Woj=13, Pow=p.50, Miasto=Gliwice
+2026-04-27 20:34:40,492 [ERROR] [!] Krytyczny błąd podczas pracy scrapera: Page.select_option: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#organ")
+
+2026-04-27 20:34:40,492 [ERROR] [!] Krytyczny błąd podczas pracy scrapera: Page.select_option: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#organ")
+
+2026-04-27 20:34:40,563 [INFO] === KONIEC SESJI SCRAPOWANIA ===
+2026-04-27 20:34:40,563 [INFO] === KONIEC SESJI SCRAPOWANIA ===
+2026-04-27 20:35:31,210 [INFO] [V] Inicjalizacja usług AI i Pinecone zakończona sukcesem.
+2026-04-27 20:35:31,210 [INFO] [V] Inicjalizacja usług AI i Pinecone zakończona sukcesem.
+2026-04-27 20:35:31,212 [INFO] === ROZPOCZYNAM SESJĘ SCRAPOWANIA: Gliwice 2024 ===
+2026-04-27 20:35:31,212 [INFO] === ROZPOCZYNAM SESJĘ SCRAPOWANIA: Gliwice 2024 ===
+2026-04-27 20:35:32,289 [INFO] [*] Otwieranie strony: https://wyszukiwarka.gunb.gov.pl
+2026-04-27 20:35:32,289 [INFO] [*] Otwieranie strony: https://wyszukiwarka.gunb.gov.pl
+2026-04-27 20:35:34,176 [INFO] [*] Ustawianie filtrów: Woj=13, Pow=p.50, Miasto=Gliwice
+2026-04-27 20:35:34,176 [INFO] [*] Ustawianie filtrów: Woj=13, Pow=p.50, Miasto=Gliwice
+2026-04-27 20:35:34,221 [INFO] [*] Czekam na załadowanie listy powiatów...
+2026-04-27 20:35:34,221 [INFO] [*] Czekam na załadowanie listy powiatów...
+2026-04-27 20:35:49,226 [ERROR] [!] Krytyczny błąd podczas pracy scrapera: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("#organ option[value='p.50']") to be visible
+
+2026-04-27 20:35:49,226 [ERROR] [!] Krytyczny błąd podczas pracy scrapera: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("#organ option[value='p.50']") to be visible
+
+2026-04-27 20:35:49,315 [INFO] === KONIEC SESJI SCRAPOWANIA ===
+2026-04-27 20:35:49,315 [INFO] === KONIEC SESJI SCRAPOWANIA ===
+2026-04-27 20:36:54,865 [INFO] [V] Inicjalizacja usług AI i Pinecone zakończona sukcesem.
+2026-04-27 20:36:54,867 [INFO] === ROZPOCZYNAM SESJĘ SCRAPOWANIA: Gliwice 2024 ===
+2026-04-27 20:36:55,921 [INFO] [*] Otwieranie strony: https://wyszukiwarka.gunb.gov.pl
+2026-04-27 20:36:57,821 [INFO] [*] Ustawianie filtrów: Woj=13, Pow=p.50, Miasto=Gliwice
+2026-04-27 20:36:57,862 [INFO] [*] Czekam na załadowanie listy powiatów...
+2026-04-27 20:37:12,867 [ERROR] [!] Krytyczny błąd podczas pracy scrapera: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("#organ option[value='p.50']") to be visible
+
+2026-04-27 20:37:12,978 [INFO] === KONIEC SESJI SCRAPOWANIA ===
+2026-04-27 20:46:35,739 [INFO] [V] Inicjalizacja usług AI i Pinecone zakończona sukcesem.
+2026-04-27 20:46:35,739 [INFO] [V] Inicjalizacja usług AI i Pinecone zakończona sukcesem.
+2026-04-27 20:46:35,740 [INFO] === ROZPOCZYNAM SESJĘ SCRAPOWANIA: Gliwice 2024 ===
+2026-04-27 20:46:35,740 [INFO] === ROZPOCZYNAM SESJĘ SCRAPOWANIA: Gliwice 2024 ===
+2026-04-27 20:46:36,903 [INFO] [*] Otwieranie strony: https://wyszukiwarka.gunb.gov.pl
+2026-04-27 20:46:36,903 [INFO] [*] Otwieranie strony: https://wyszukiwarka.gunb.gov.pl
+2026-04-27 20:46:38,981 [INFO] [*] Ustawianie filtrów: Woj=13, Pow=p.50, Miasto=Gliwice
+2026-04-27 20:46:38,981 [INFO] [*] Ustawianie filtrów: Woj=13, Pow=p.50, Miasto=Gliwice
+2026-04-27 20:46:39,180 [INFO] [*] Czekam na załadowanie listy powiatów...
+2026-04-27 20:46:39,180 [INFO] [*] Czekam na załadowanie listy powiatów...
+2026-04-27 20:46:54,220 [ERROR] [!] Krytyczny błąd podczas pracy scrapera: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("#organ option[value='p.50']") to be visible
+
+2026-04-27 20:46:54,220 [ERROR] [!] Krytyczny błąd podczas pracy scrapera: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("#organ option[value='p.50']") to be visible
+
+2026-04-27 20:46:54,325 [INFO] === KONIEC SESJI SCRAPOWANIA ===
+2026-04-27 20:46:54,325 [INFO] === KONIEC SESJI SCRAPOWANIA ===
+2026-04-27 20:55:59,389 [INFO] [V] Usługi AI gotowe.
+2026-04-27 20:55:59,389 [INFO] === START: Gliwice (2024) ===
+2026-04-27 20:56:01,119 [INFO] [*] Wybieranie województwa...
+2026-04-27 20:56:01,251 [INFO] [*] Czekam na powiaty (max 10s)...
+2026-04-27 20:56:11,255 [WARNING] [!] Timeout czekania na opcję. Próbuję mimo to...
+2026-04-27 20:56:41,265 [ERROR] [!] Błąd krytyczny: Page.select_option: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#organ")
+
+2026-04-27 20:56:41,352 [INFO] === KONIEC SESJI ===
+2026-04-27 20:56:46,809 [INFO] [V] Usługi AI gotowe.
+2026-04-27 20:56:46,810 [INFO] === START: Gliwice (2024) ===
+2026-04-27 20:56:48,149 [INFO] [*] Wybieranie województwa...
+2026-04-27 20:56:48,179 [INFO] [*] Czekam na powiaty (Starosta Gliwicki)...
+2026-04-27 20:57:21,188 [WARNING] [!] Nie udało się wybrać powiatu po nazwie: Page.select_option: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#organ")
+
+2026-04-27 20:57:48,254 [INFO] [V] Usługi AI gotowe.
+2026-04-27 20:57:48,254 [INFO] === START: Gliwice (2024) ===
+2026-04-27 20:57:49,583 [INFO] [*] Wybieranie województwa...
+2026-04-27 20:57:49,681 [INFO] [*] Czekam na powiaty (Starosta Gliwicki)...
+2026-04-27 20:57:51,194 [ERROR] [!] Błąd krytyczny: Page.select_option: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#organ")
+
+2026-04-27 20:57:51,273 [INFO] === KONIEC SESJI ===
+2026-04-27 20:57:54,685 [INFO] [*] Dostępne opcje w #organ: []...
+2026-04-27 20:58:24,700 [WARNING] [!] Błąd wyboru. Zapisuję debug info...
+2026-04-27 20:58:24,782 [INFO] [*] Próba wyboru przez klawiaturę...
+2026-04-27 20:58:54,786 [ERROR] [!] Błąd krytyczny: Page.focus: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#organ")
+
+2026-04-27 20:58:54,874 [INFO] === KONIEC SESJI ===
+2026-04-27 21:14:21,726 [INFO] [V] Usługi AI i Pinecone gotowe.
+2026-04-27 21:14:21,726 [INFO] [V] Usługi AI i Pinecone gotowe.
+2026-04-27 21:14:21,728 [INFO] === SESJA: Gliwice 2024 ===
+2026-04-27 21:14:21,728 [INFO] === SESJA: Gliwice 2024 ===
+2026-04-27 21:14:24,965 [INFO] [*] Wybieranie województwa (śląskie)...
+2026-04-27 21:14:24,965 [INFO] [*] Wybieranie województwa (śląskie)...
+2026-04-27 21:14:29,772 [INFO] [*] Wybieranie powiatu (Starosta Gliwicki)...
+2026-04-27 21:14:29,772 [INFO] [*] Wybieranie powiatu (Starosta Gliwicki)...
+2026-04-27 21:14:59,782 [ERROR] [!] Błąd krytyczny: Page.focus: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#organ")
+
+2026-04-27 21:14:59,782 [ERROR] [!] Błąd krytyczny: Page.focus: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#organ")
+
+2026-04-27 21:14:59,857 [INFO] === KONIEC ===
+2026-04-27 21:14:59,857 [INFO] === KONIEC ===

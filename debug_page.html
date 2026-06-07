@@ -1,0 +1,954 @@
+<!DOCTYPE html><html lang="pl"><head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+        <title>Wyszukiwarka publiczna RWDZ GUNB</title>
+<!--        <title>Wyszukiwarka publiczna RWDZ GUNB</title> -->
+
+        <!-- Bootstrap -->
+        <link href="https://wyszukiwarka.gunb.gov.pl///Css/bootstrap.min.css?20260427205750" rel="stylesheet">
+        <link href="https://wyszukiwarka.gunb.gov.pl///Css/bootstrap-datepicker.min.css?20260427205750" rel="stylesheet">
+        <link href="https://wyszukiwarka.gunb.gov.pl///Css/style.css?20260427205750" rel="stylesheet">
+        <link href="https://wyszukiwarka.gunb.gov.pl///Css/map.css?20260427205750" rel="stylesheet">
+        <link href="https://wyszukiwarka.gunb.gov.pl///Css/ol.css?20260427205750" rel="stylesheet" type="text/css">
+                        <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/themes/smoothness/jquery-ui.css?20260427205750">
+
+        <script async="" src="https://scripts.clarity.ms/0.8.61/clarity.js"></script><script async="" src="https://www.clarity.ms/tag/o525da1094"></script><script type="text/javascript" async="" src="https://files.startquestion.com/dist/widget/embeddable.js"></script><script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+        <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+        <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+        <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+        <!--[if lt IE 9]>
+          <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+          <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+
+
+        <!-- Script added by PZ for RWDZ-16 adding a survey to the public search page of RWDZ -->
+        <script type="text/javascript">
+        !function(e,t,n,a,r){
+            var l=e.Startquestion=e.Startquestion||{};
+            if(l.invoked){
+                e.console&&console.warn&&console.warn("Startquestion snippet included twice.");
+                return
+            }
+            l.invoked=!0,l.queue=[],l.call=function(){
+                l.queue.push(Array.prototype.slice.call(arguments))
+            };
+            var s=t.createElement("script");
+            s.type="text/javascript",s.async=!0,s.src=n;
+            var p=t.getElementsByTagName("script")[0];
+            p.parentNode.insertBefore(s,p),l.call({
+                type:"load",
+                config:{
+                    key:a,
+                    api:r
+                }
+            })
+        }(
+            window,
+            document,
+            'https://files.startquestion.com/dist/widget/embeddable.js',
+            '56ef6afa-5cc2-4fff-b5c9-2fbe3f1cb516',
+            'https://app.startquestion.com'
+        );
+        </script>
+
+
+        <!-- Google tag (gtag.js) -->
+        <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-T0F03YXF74"></script>
+        
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){
+            dataLayer.push(arguments);
+          }
+          gtag('js', new Date());
+
+          gtag('config', 'G-T0F03YXF74');
+        </script>
+        
+
+        <!-- Clarity analytics -->
+        
+        <script type="text/javascript">
+            (function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "o525da1094");
+        </script>
+        
+
+    </head>
+    <body data-spy="scroll" data-target="#nav2"> 
+        <a class="sr-only" name="top" id="top"></a>
+        <a href="#content-anchor" class="sr-only sr-only-focusable">Przejdź do treści</a>
+        <a href="#main-nav" class="sr-only sr-only-focusable">Przejdź do menu</a>
+
+        <nav class="navbar navbar-default">
+            <div class="container-fluid">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Wyłącz / włącz nawigację</span>
+                    </button>
+                    <a class="navbar-brand" href="/"><abbr title="Główny Urząd Nadzoru Budowlanego">GUNB</abbr></a>
+                </div>
+
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <a id="main-nav" name="main-nav"></a>
+                    <ul class="nav navbar-nav">
+                            <li class="active"><a href="/">Wyszukiwarka 
+        <span class="sr-only">(obecnie wybrany)</span></a></li>
+
+                            <li><a href="/mapa/">Wyszukiwanie na mapie 
+        </a></li>
+
+                            <li><a href="/urzedy/">Kontakt z urzędem 
+        </a></li>
+
+                            <li><a href="/deklaracja-dostepnosci/">Deklaracja dostępności 
+        </a></li>
+
+                            <li><a href="/o-wyszukiwarce/">O wyszukiwarce 
+        </a></li>
+
+                    </ul>
+
+                    <ul class="nav navbar-nav navbar-right accessibility-controls">
+                        <li class="font-standard"><a href="/changeStyle/?font=st" title="Standardowy rozmiar czcionki">A</a></li>
+                        <li class="font-bigger"><a href="/changeStyle/?font=plus" title="Powiększony rozmiar czcionki">A+</a></li>
+                        <li class="font-biggest"><a href="/changeStyle/?font=plusplus" title="Mocno powiększony rozmiar czcionki">A++</a></li>
+                        <li class="high-contrast"><a href="/changeStyle/?contrast=c1" title="Wysoki kontrast"><span class="glyphicon glyphicon-eye-open" aria-hidden="true"></span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div id="main">
+                        <div id="menu" class="col-md-2 col-lg-offset-1 col-lg-2 hidden-sm">
+                <ul id="nav" class="nav nav-pills nav-stacked">
+                        <li class="active"><a href="/">Wyszukiwarka 
+        <span class="sr-only">(obecnie wybrany)</span></a></li>
+
+                        <li><a href="/mapa/">Wyszukiwanie na mapie 
+        </a></li>
+
+                        <li><a href="/urzedy/">Kontakt z urzędem 
+        </a></li>
+
+                        <li><a href="/deklaracja-dostepnosci/">Deklaracja dostępności 
+        </a></li>
+
+                        <li><a href="/o-wyszukiwarce/">O wyszukiwarce 
+        </a></li>
+
+                </ul>
+
+                <div id="gunbinfo2" class="text-left hidden-xs hidden-sm">
+                    <span>Wyszukiwarkę udostępnia:</span>
+                    <address>
+                        <b>Główny Urząd Nadzoru Budowlanego</b> <br>
+                        ul. Krucza 38/42 <br>
+                        00-926 Warszawa
+                    </address>
+                </div>
+                <!--moje -->
+             <div id="gunbinfo_pobranie" class="text-left hidden-xs hidden-sm">
+                    <span>Dane z wyszukiwarki do pobrania w formacie CSV</span>
+                    <address>
+                    <a href="https://wyszukiwarka.gunb.gov.pl/pobranie.html">Dane do pobrania</a>
+                    </address>
+                </div>
+             <!--    koniec moje  -->
+
+            </div>
+                                    <div id="content" class="col-md-10 col-lg-7 panel panel-default">
+                            <a id="content-anchor" name="content-anchor"></a>
+                <div class="panel-body">
+        <div id="header" class="page-header col-md-offset-1 col-md-10">
+        <div style="text-align: center;">
+             <a href="https://www.gunb.gov.pl"><img title="Główny Urząd Nadzoru Budowlanego" alt="GUNB" src="/Img/gunb30.png" width="300"></a>
+        </div>
+	<a href="/o-wyszukiwarce/#projektue"><img class="img-responsive" title="Unia Europejska - Europejski Fundusz Społeczny -Wiedz Edukacja Rozwój" alt="Unia Europejska - Europejski Fundusz Społeczny -Wiedza Edukacja Rozwój" src="/Img/ue.png"></a>
+        <h1>Wyszukiwarka publiczna <abbr title="Rejestr wniosków, decyzji i zgłoszeń">RWDZ</abbr></h1>
+        <br>
+        <div class="alert alert-info">
+          <span aria-hidden="true">Witamy na stronie <b>wyszukiwarki Rejestru Wniosków, Decyzji i Zgłoszeń</b> w sprawach budowlanych.</span> Możesz wyszukiwać po dowolnych wprowadzonych kryteriach. Żadne z pól nie jest obowiązkowe.
+        </div>
+    </div>
+
+    <form id="search" class="form-horizontal" data-gtm-form-interact-id="0">
+
+        <label for="rwd_document_type" class="col-sm-4 control-label">Rodzaj wyszukiwania</label>
+        <div id="rodzaj" class="col-sm-6 form-group">
+            <div class="radio">
+                <label>
+                    <input type="radio" name="document_type" value="rwd" checked="checked" style="">
+                    Wyszukiwanie pozwoleń na budowę
+                </label>
+            </div>
+            <div class="radio">
+                <label>
+                    <input type="radio" name="document_type" value="rz" style="">
+                    Wyszukiwanie zgłoszeń zamierzenia budowlanego
+                </label>
+            </div>
+        </div>
+        <div class="row">
+            <h4 class="col-sm-offset-4 col-sm-6 text-primary">Informacje o dokumencie</h4>
+        </div>
+
+        <div class="form-group">
+                        <label for="rwd_document_type" class="col-sm-4 control-label">Typ dokumentu (Rejestr Wniosków i Decyzji)</label>
+            <div class="col-sm-6">
+                <select class="form-control" name="rwd_document_type" id="rwd_document_type">
+                    <option>
+                        Dowolny
+                    </option>
+                    <option>
+                        W trakcie rozpatrywania
+                    </option>
+                    <option>
+                        Wycofany przez inwestora
+                    </option>
+                    <option>
+                        Bez rozpatrzenia
+                    </option>
+                    <option>
+                        Decyzja pozytywna
+                    </option>
+                    <option>
+                        Decyzja odmowna
+                    </option>
+                    <option>
+                        Decyzja umarzająca
+                    </option>
+                </select>
+            </div>
+        </div>
+        <div class="form-group" style="display: none;">
+                        <label for="rz_document_type" class="col-sm-4 control-label">Typ dokumentu (Rejestr Zgłoszeń)</label>
+            <div class="col-sm-6">
+                <select class="form-control" name="rz_document_type" id="rz_document_type" disabled="">
+                    <option>
+                        Dowolny
+                    </option>
+                    <option>
+                        Sprawa w toku
+                    </option>
+                    <option>
+                        Brak sprzeciwu
+                    </option>
+                    <option>
+                        Decyzja o sprzeciwie
+                    </option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-group">
+                        <label for="request_number" class="col-sm-4 control-label">Numer ewidencyjny wniosku</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="request_number" id="request_number" value="" style="">
+            </div>
+        </div>
+        <div class="form-group" style="display: none;">
+                        <label for="notification_number" class="col-sm-4 control-label">Numer ewidencyjny zgłoszenia</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="notification_number" id="notification_number" value="" disabled="" style="">
+            </div>
+        </div>
+        <div class="form-group">
+                        <label for="decision_number" class="col-sm-4 control-label">Numer ewidencyjny decyzji</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="decision_number" id="decision_number" value="" style="">
+            </div>
+        </div>
+
+        <!--<div class="form-group">
+                        <span id="helpBlock" class="sr-only col-sm-offset-4 col-sm-6 help-block">Format daty to RRRR-MM-DD</span>
+            <label for="date_min" class="col-sm-4 control-label">Minimalna data złożenia wniosku lub zgłoszenia</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="date_min" id="date_min" value="" placeholder="Format daty to RRRR-MM-DD">
+            </div>
+        </div>
+        <div class="form-group">
+                        <label for="date_max" class="col-sm-4 control-label">Maksymalna data złożenia wniosku lub zgłoszenia</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="date_max" id="date_max" value="" placeholder="Format daty to RRRR-MM-DD">
+            </div>
+        </div>-->
+
+        <div class="form-group">
+                        <label class="col-sm-4 control-label">Data złożenia<br> wniosku / zgłoszenia</label>
+            <div class="col-sm-6 form-inline">
+                <label for="date_min" class="control-label" style="width: 8%; height: 34px; text-align: left;">od</label>
+                <input class="form-control" name="date_min" id="date_min" value="" placeholder="RRRR-MM-DD" style="width: 40%;">
+                <label for="date_max" class="control-label" style="width: 8%; height: 34px; text-align: center;">do</label>
+                <input class="form-control" name="date_max" id="date_max" value="" placeholder="RRRR-MM-DD" style="width: 40%;">
+            </div>
+        </div>
+
+        <div class="form-group">
+                        <label class="col-sm-4 control-label">Data wydania decyzji</label>
+            <div class="col-sm-6 form-inline">
+                <label for="decision_date_min" class="control-label" style="width: 8%; height: 34px; text-align: left;">od</label>
+                <input class="form-control" name="decision_date_min" id="decision_date_min" value="" placeholder="RRRR-MM-DD" style="width: 40%;">
+                <label for="decision_date_max" class="control-label" style="width: 8%; height: 34px; text-align: center;">do</label>
+                <input class="form-control" name="decision_date_max" id="decision_date_max" value="" placeholder="RRRR-MM-DD" style="width: 40%;">
+            </div>
+        </div>
+
+        <div class="row">
+            <h4 class="col-sm-offset-4 col-sm-6 text-primary">Właściwość miejscowa</h4>
+        </div>
+
+        <div class="form-group">
+                        <label for="organ_region" class="col-sm-4 control-label">Województwo</label>
+            <div class="col-sm-6">
+                <select class="form-control" name="organ_region" id="organ_region" data-gtm-form-interact-field-id="0">
+                                            <option value="all">Cała Polska</option>
+
+                                            <option value="259">dolnośląskie</option>
+
+                                            <option value="260">kujawsko-pomorskie</option>
+
+                                            <option value="261">łódzkie</option>
+
+                                            <option value="5">lubelskie</option>
+
+                                            <option value="6">lubuskie</option>
+
+                                            <option value="7">małopolskie</option>
+
+                                            <option value="8">mazowieckie</option>
+
+                                            <option value="9">opolskie</option>
+
+                                            <option value="10">podkarpackie</option>
+
+                                            <option value="11">podlaskie</option>
+
+                                            <option value="12">pomorskie</option>
+
+                                            <option value="13">śląskie</option>
+
+                                            <option value="14">świętokrzyskie</option>
+
+                                            <option value="262">warmińsko-mazurskie</option>
+
+                                            <option value="15">wielkopolskie</option>
+
+                                            <option value="16">zachodniopomorskie</option>
+
+                                    </select>
+            </div>
+        </div>
+
+        <div class="form-group">
+                        <label for="org" class="col-sm-4 control-label">Organ administracji</label>
+            <div class="col-sm-6">
+                <select class="form-control" name="org" id="org"><option value="all">Dowolny</option><option value="p.169">Prezydent Miasta Bielsko-Biała</option><option value="p.146">Prezydent Miasta Bytom</option><option value="p.151">Prezydent Miasta Chorzów (Powiat grodzki)</option><option value="p.138">Prezydent Miasta Częstochowa</option><option value="p.145">Prezydent Miasta Dąbrowa Górnicza (Powiat grodzki)</option><option value="p.152">Prezydent Miasta Gliwice</option><option value="p.170">Prezydent Miasta Jastrzębie Zdrój</option><option value="p.167">Prezydent Miasta Jaworzno</option><option value="p.157">Prezydent Miasta Katowice</option><option value="p.165">Prezydent Miasta Mysłowice</option><option value="p.153">Prezydent Miasta Piekary Śląskie</option><option value="p.294">Prezydent Miasta Piekary Śląskie - old</option><option value="p.148">Prezydent Miasta Ruda Śląska</option><option value="p.155">Prezydent Miasta Rybnik</option><option value="p.150">Prezydent Miasta Siemianowice Śląskie</option><option value="p.154">Prezydent Miasta Sosnowiec</option><option value="p.149">Prezydent Miasta Świętochłowice</option><option value="p.164">Prezydent miasta Tychy</option><option value="p.147">Prezydent Miasta Zabrze</option><option value="p.163">Prezydent Miasta Żory</option><option value="p.37">Starosta Powiatu Będzin (Powiat ziemski)</option><option value="p.161">Starosta Powiatu Bielsko-Biała</option><option value="p.168">Starosta Powiatu Bieruń</option><option value="p.158">Starosta Powiatu Cieszyn</option><option value="p.43">Starosta Powiatu Częstochowa</option><option value="p.144">Starosta Powiatu Gliwice</option><option value="p.139">Starosta Powiatu Kłobuck</option><option value="p.140">Starosta Powiatu Lubliniec</option><option value="p.162">Starosta Powiatu Mikołów</option><option value="p.141">Starosta Powiatu Myszków</option><option value="p.160">Starosta Powiatu Pszczyna</option><option value="p.166">Starosta Powiatu Racibórz</option><option value="p.156">Starosta Powiatu Rybnik</option><option value="p.143">Starosta Powiatu Tarnowskie Góry</option><option value="p.159">Starosta Powiatu Wodzisław Śląski</option><option value="p.142">Starosta Powiatu Zawiercie</option><option value="p.44">Starosta Powiatu Żywiec</option><option value="w.174">Wojewoda Śląski</option><option value="w.175">Wojewoda Śląski - Delegatura w Bielsko-Białej</option><option value="w.176">Wojewoda Śląski - Delegatura w Częstochowie</option></select>
+            </div>
+        </div>
+
+        <div class="row">
+            <h4 class="col-sm-offset-4 col-sm-6 text-primary">Informacje o obiekcie</h4>
+        </div>
+
+        <div class="form-group">
+                        <label for="region" class="col-sm-4 control-label">Województwo</label>
+            <div class="col-sm-6">
+                <select class="form-control" name="region" id="region">
+                                            <option value="all">Cała Polska</option>
+
+					                        <option value="-1">polski obszar morski</option>
+
+					                        <option value="259">dolnośląskie</option>
+
+					                        <option value="260">kujawsko-pomorskie</option>
+
+					                        <option value="261">łódzkie</option>
+
+					                        <option value="5">lubelskie</option>
+
+					                        <option value="6">lubuskie</option>
+
+					                        <option value="7">małopolskie</option>
+
+					                        <option value="8">mazowieckie</option>
+
+					                        <option value="9">opolskie</option>
+
+					                        <option value="10">podkarpackie</option>
+
+					                        <option value="11">podlaskie</option>
+
+					                        <option value="12">pomorskie</option>
+
+					                        <option value="13">śląskie</option>
+
+					                        <option value="14">świętokrzyskie</option>
+
+					                        <option value="262">warmińsko-mazurskie</option>
+
+					                        <option value="15">wielkopolskie</option>
+
+					                        <option value="16">zachodniopomorskie</option>
+
+					                </select>
+            </div>
+        </div>
+        <div class="form-group">
+                        <label for="city" class="col-sm-4 control-label">Miejscowość</label>
+            <div class="col-sm-6">
+                <input class="form-control ui-autocomplete-input" name="city" id="city" value="" autocomplete="off" style="">
+            </div>
+        </div>
+        <div class="form-group">
+                        <label for="street" class="col-sm-4 control-label">Ulica</label>
+            <div class="col-sm-6">
+                <input class="form-control ui-autocomplete-input" name="street" id="street" value="" autocomplete="off" style="">
+            </div>
+        </div>
+        <div class="form-group">
+                        <label for="house_nr" class="col-sm-4 control-label">Numer domu</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="house_nr" id="house_nr" value="" style="">
+            </div>
+        </div>
+        
+        
+        <div class="form-group">
+            <label for="ew_parcel" class="col-sm-4 control-label">Nr działki ew.</label>
+            <div class="col-sm-6">
+                <div class="input-group">
+                    <input class="form-control" name="ew_parcel" id="ew_parcel" value="" style="">
+                    <div class="input-group-btn">
+                        <button id="ew-parcel-help" style="" type="button" class="btn btn-default" aria-label="Pomoc" data-toggle="tooltip" data-placement="top" title="" data-original-title="W celu zwiększenia precyzji wyników wyszukiwania, oprócz numeru działki należy dodatkowo podać inne informacje precyzujące lokalizację inwestycji, np. obręb ewidencyjny, organ administracji lub adres obiektu budowlanego.">
+                            <span class="glyphicon glyphicon-question-sign"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="form-group">
+                        <div class="sr-only">
+                <span id="helpBlock" class="sr-only col-sm-offset-4 col-sm-6 help-block">Podaj numer obrębu w formacie XXXXXX_X.XXXX</span>
+            </div>
+            
+            <label for="ew_organ" class="col-sm-4 control-label">Obręb ew.</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="ew_organ" id="ew_organ" value="" placeholder="Podaj nr obrębu w formacie XXXXXX_X.XXXX" style="">
+            </div>
+        </div>
+        <div class="form-group">
+                        <label for="ew_sheet" class="col-sm-4 control-label">Arkusz mapy</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="ew_sheet" id="ew_sheet" value="" style="">
+            </div>
+        </div>
+        
+        <div class="row">
+            <h4 class="col-sm-offset-4 col-sm-6 text-primary">Zamierzenie budowlane</h4>
+        </div>
+
+        <div class="form-group">
+                        <label for="invest_purpose" class="col-sm-4 control-label">Rodzaj zamierzenia budowlanego</label>
+            <div class="col-sm-6">
+                <select class="form-control" name="invest_purpose" id="invest_purpose">
+                                            <option value="all">Dowolne</option>
+
+					                        <option value="1">budowa nowego/nowych obiektów budowlanych</option>
+
+					                        <option value="2">rozbudowa istniejącego/istniejących obiektów budowlanych</option>
+
+					                        <option value="3">nadbudowa istniejącego/istniejących obiektów budowlanych</option>
+
+					                        <option value="4">odbudowa istniejącego/istniejących obiektów budowlanych</option>
+
+					                        <option value="5">rozbiórka istniejącego obiektu budowlanego</option>
+
+					                        <option value="6">wykonanie robót budowlanych innych niż wymienione powyżej</option>
+
+					                </select>
+            </div>
+        </div>
+        <div class="form-group">
+                        <label for="invest" class="col-sm-4 control-label">Kategoria obiektu</label>
+            <div class="col-sm-6">
+                <select class="form-control" name="invest" id="invest">
+                                            <option value="all">Dowolna</option>
+
+					                        <option value="2">I</option>
+
+					                        <option value="64">II</option>
+
+					                        <option value="65">III</option>
+
+					                        <option value="63">IV</option>
+
+					                        <option value="59">V</option>
+
+					                        <option value="62">VI</option>
+
+					                        <option value="50">VII</option>
+
+					                        <option value="61">VIII</option>
+
+					                        <option value="22">IX</option>
+
+					                        <option value="71">X</option>
+
+					                        <option value="60">XI</option>
+
+					                        <option value="72">XII</option>
+
+					                        <option value="73">XIII</option>
+
+					                        <option value="51">XIV</option>
+
+					                        <option value="58">XV</option>
+
+					                        <option value="52">XVI</option>
+
+					                        <option value="54">XVII</option>
+
+					                        <option value="53">XVIII</option>
+
+					                        <option value="55">XIX</option>
+
+					                        <option value="74">XX</option>
+
+					                        <option value="57">XXI</option>
+
+					                        <option value="49">XXII</option>
+
+					                        <option value="56">XXIII</option>
+
+					                        <option value="75">XXIV</option>
+
+					                        <option value="76">XXV</option>
+
+					                        <option value="79">XXVI</option>
+
+					                        <option value="77">XXVII</option>
+
+					                        <option value="78">XXVIII</option>
+
+					                        <option value="80">XXIX</option>
+
+					                        <option value="81">XXX</option>
+
+					                </select>
+            </div>
+            <div class="col-sm-offset-4 col-sm-6" id="invest_description"></div>
+        </div>
+        <div class="form-group">
+                        <label for="intention_name" class="col-sm-4 control-label">Nazwa zamierzenia</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="intention_name" id="intention_name" value="" style="">
+            </div>
+        </div>
+
+        <div id="captcha" class="row">
+            <h4 class="col-sm-offset-4 col-sm-6 text-primary">Zabezpieczenie (pole obowiązkowe)</h4>
+        </div>
+
+        <div class="form-group">
+                        <label for="sec_code" class="col-sm-4 control-label">Wpisz kod znajdujący się na obrazku poniżej:</label>
+            <div class="col-sm-6">
+                <input class="form-control" name="sec_code" id="sec_code" autocomplete="off" style="">
+                <audio id="captcha_image_audio" preload="none" style="display: none">
+                    <source id="captcha_image_source_mp3" src="/securimage_play.php?id=1777316270&amp;format=mp3" type="audio/mpeg">
+                    <source id="captcha_image_source_wav" src="/securimage_play.php?id=1777316270" type="audio/wav">
+                    
+                </audio>
+                <img id="sec_code_captcha" src="/securimage_show.php?1777316270" alt="CAPTCHA">
+            </div>
+                        <div class="col-sm-1" id="captcha_image_audio_controls">
+                <!-- play button and loading image that gets toggled when audio is loading -->
+                    <a class="captcha_play_button" href="/securimage_play.php?id=1777316270" onclick="return false">
+                    <img class="captcha_play_image" height="32" width="32" src="/Img/audio_icon.png" alt="Wypowiedz kod captcha" style="border: 0px">
+              <!--      <img class="captcha_loading_image rotating" height="32" width="32" src="images/loading.png" alt="Loading audio" style="display: none">-->
+                    </a>
+                    <noscript>Włącz Javascript aby wypowiedzieć captchę</noscript>
+            </div>
+                    </div>
+
+        <div class="col-md-offset-4">
+            <button type="submit" name="submit" value="submit" class="btn btn-default search"><span class="glyphicon glyphicon-search text-primary" aria-hidden="true"></span> Wyszukaj</button>
+        </div>
+
+
+    </form>
+
+    <script type="text/javascript" src="/securimage.js"></script>
+    <script type="text/javascript">
+        captcha_image2_audioObj = new SecurimageAudio({ audioElement: 'captcha_image_audio', controlsElement: 'captcha_image_audio_controls' });
+    </script>
+
+</div>
+<p id="counter" class="font-smaller text-right" style="display: none">Licznik odwiedzin: <span id="counter-num"></span></p>
+
+            </div>
+
+                        <div id="content" class="footer col-lg-offset-3 col-md-offset-2 col-md-10 col-lg-7">
+                    </div>
+
+        <script src="https://wyszukiwarka.gunb.gov.pl///Js/bootstrap.min.js"></script>
+        <script src="https://wyszukiwarka.gunb.gov.pl///Js/bootstrap-datepicker.min.js"></script>
+        <script src="https://wyszukiwarka.gunb.gov.pl///Js/script.js"></script>
+        <script src="https://wyszukiwarka.gunb.gov.pl///Js/map/config/cities.js"></script>
+    
+
+</div><ul class="ui-autocomplete ui-front ui-menu ui-widget ui-widget-content" id="ui-id-1" tabindex="0" style="display: none;"></ul><span role="status" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></span><ul class="ui-autocomplete ui-front ui-menu ui-widget ui-widget-content" id="ui-id-2" tabindex="0" style="display: none;"></ul><span role="status" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></span><div id="startquestion-container"><style>
+    
+  
+@-webkit-keyframes sq-scale-in-left {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 0% 50%;
+            transform-origin: 0% 50%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 0% 50%;
+            transform-origin: 0% 50%;
+    opacity: 1;
+  }
+}
+
+@keyframes sq-scale-in-left {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 0% 50%;
+            transform-origin: 0% 50%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 0% 50%;
+            transform-origin: 0% 50%;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes sq-scale-in-right {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 100% 50%;
+            transform-origin: 100% 50%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 100% 50%;
+            transform-origin: 100% 50%;
+    opacity: 1;
+  }
+}
+
+@keyframes sq-scale-in-right {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 100% 50%;
+            transform-origin: 100% 50%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 100% 50%;
+            transform-origin: 100% 50%;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes sq-scale-in-top {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 50% 0%;
+            transform-origin: 50% 0%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 50% 0%;
+            transform-origin: 50% 0%;
+    opacity: 1;
+  }
+}
+
+@keyframes sq-scale-in-top {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 50% 0%;
+            transform-origin: 50% 0%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 50% 0%;
+            transform-origin: 50% 0%;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes sq-scale-in-bottom {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 50% 100%;
+            transform-origin: 50% 100%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 50% 100%;
+            transform-origin: 50% 100%;
+    opacity: 1;
+  }
+}
+
+@keyframes sq-scale-in-bottom {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 50% 100%;
+            transform-origin: 50% 100%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 50% 100%;
+            transform-origin: 50% 100%;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes sq-scale-in-top-left {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 0% 0%;
+            transform-origin: 0% 0%;
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 0% 0%;
+            transform-origin: 0% 0%;
+    opacity: 1;
+  }
+}
+
+@keyframes sq-scale-in-top-left {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 0% 0%;
+            transform-origin: 0% 0%;
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 0% 0%;
+            transform-origin: 0% 0%;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes sq-scale-in-top-right {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 100% 0%;
+            transform-origin: 100% 0%;
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 100% 0%;
+            transform-origin: 100% 0%;
+    opacity: 1;
+  }
+}
+
+@keyframes sq-scale-in-top-right {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 100% 0%;
+            transform-origin: 100% 0%;
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 100% 0%;
+            transform-origin: 100% 0%;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes sq-scale-in-bottom-left {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 0% 100%;
+            transform-origin: 0% 100%;
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 0% 100%;
+            transform-origin: 0% 100%;
+    opacity: 1;
+  }
+}
+
+@keyframes sq-scale-in-bottom-left {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 0% 100%;
+            transform-origin: 0% 100%;
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 0% 100%;
+            transform-origin: 0% 100%;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes sq-scale-in-bottom-right {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 100% 100%;
+            transform-origin: 100% 100%;
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 100% 100%;
+            transform-origin: 100% 100%;
+    opacity: 1;
+  }
+}
+
+@keyframes sq-scale-in-bottom-right {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 100% 100%;
+            transform-origin: 100% 100%;
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 100% 100%;
+            transform-origin: 100% 100%;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes sq-fade-in {
+  0% {
+    -webkit-transform: scale(0.9);
+            transform: scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes sq-fade-in {
+  0% {
+    -webkit-transform: scale(0.9);
+            transform: scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1;
+  }
+}
+
+  
+.sq-entrance-center-left {
+  -webkit-animation: sq-scale-in-left 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: sq-scale-in-left 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.sq-entrance-center-right {
+  -webkit-animation: sq-scale-in-right 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: sq-scale-in-right 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.sq-entrance-top-center {
+  -webkit-animation: sq-scale-in-top 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: sq-scale-in-top 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.sq-entrance-bottom-center {
+  -webkit-animation: sq-scale-in-bottom 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: sq-scale-in-bottom 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.sq-entrance-top-left {
+  -webkit-animation: sq-scale-in-top-left 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: sq-scale-in-top-left 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.sq-entrance-top-right {
+  -webkit-animation: sq-scale-in-top-right 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: sq-scale-in-top-right 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.sq-entrance-bottom-left {
+  -webkit-animation: sq-scale-in-bottom-left 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: sq-scale-in-bottom-left 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.sq-entrance-bottom-right {
+  -webkit-animation: sq-scale-in-bottom-right 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: sq-scale-in-bottom-right 0.35s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+.sq-entrance-center-center {
+  -webkit-animation: sq-fade-in 0.35s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+  animation: sq-fade-in 0.35s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+}
+
+
+  </style></div></body></html>
